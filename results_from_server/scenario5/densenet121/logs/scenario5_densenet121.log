@@ -1,0 +1,8 @@
+2026-03-16 17:07:30 | scenario5.densenet121 | INFO | ━━━  SCENARIO 5 — Layer-Wise Probing  |  Model: densenet121  |  Device: cuda
+2026-03-16 17:07:30 | scenario5.densenet121 | INFO |   Layers: {'early': 'backbone.features.denseblock1', 'middle': 'backbone.features.denseblock3', 'final': 'backbone.features.denseblock4'}
+2026-03-16 17:07:30 | scenario5.densenet121 | INFO |   Resolved layers: {'early': 'backbone.features.denseblock1', 'middle': 'backbone.features.denseblock3', 'final': 'backbone.features.denseblock4'}
+2026-03-16 17:07:46 | scenario5.densenet121 | INFO |   early    (backbone.features.denseblock1)               Val:  74.61%  Train:  86.41%
+2026-03-16 17:07:50 | scenario5.densenet121 | INFO |   middle   (backbone.features.denseblock3)               Val:  90.85%  Train: 100.00%
+2026-03-16 17:07:54 | scenario5.densenet121 | INFO |   final    (backbone.features.denseblock4)               Val:  91.21%  Train: 100.00%
+2026-03-16 17:07:54 | scenario5.densenet121 | INFO |   ✓ Model densenet121 done
+

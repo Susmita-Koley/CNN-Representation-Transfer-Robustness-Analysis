@@ -1,0 +1,40 @@
+# GNR638 Assignment 2 — Required Packages
+# Install with: pip install -r requirements.txt
+
+# ── Core Deep Learning ──────────────────────────────────────
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0          # pulled as a torch dependency
+
+# ── Pretrained Models ───────────────────────────────────────
+timm>=0.9.12
+
+# ── Data Science ────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# ── Visualisation ───────────────────────────────────────────
+matplotlib>=3.7.0
+seaborn>=0.12.0
+Pillow>=10.0.0
+
+# ── Progress bars ────────────────────────────────────────────
+tqdm>=4.66.0
+
+# ── Config ──────────────────────────────────────────────────
+PyYAML>=6.0.1
+
+# ── Logging ─────────────────────────────────────────────────
+tensorboard>=2.14.0
+
+# ── FLOPs / MACs (at least one required) ────────────────────
+thop>=0.1.1                # primary FLOPs counter
+# fvcore>=0.1.5            # fallback — uncomment if thop unavailable
+
+# ── Optional: UMAP ───────────────────────────────────────────
+# umap-learn>=0.5.3        # uncomment to enable UMAP plots
+
+# ── Optional: WandB (alternative to TensorBoard) ─────────────
+# wandb>=0.16.0

@@ -1,0 +1,22 @@
+2026-03-16 15:27:27 | scenario2.densenet121 | INFO | ━━━  SCENARIO 2 — Fine-Tuning Strategies  |  Model: densenet121  |  Device: cuda
+2026-03-16 15:27:27 | scenario2.densenet121 | INFO |   ── Strategy: linear_probe ──
+2026-03-16 15:27:28 | scenario2.densenet121 | INFO |     Trainable: 0.4%
+2026-03-16 15:29:05 | scenario2.densenet121 | INFO |   ── Strategy: last_block ──
+2026-03-16 15:29:05 | scenario2.densenet121 | INFO |     Trainable: 100.0%
+2026-03-16 15:35:29 | scenario2.densenet121 | INFO |   ── Strategy: full_finetune ──
+2026-03-16 15:35:29 | scenario2.densenet121 | INFO |     Trainable: 100.0%
+2026-03-16 15:41:53 | scenario2.densenet121 | INFO |   ── Strategy: selective ──
+2026-03-16 15:41:56 | scenario2.densenet121 | INFO |     Trainable: 20.0%
+2026-03-16 15:47:48 | scenario2.densenet121 | INFO |   ✓ Model densenet121 done
+
+2026-03-16 21:01:58 | scenario2.densenet121 | INFO | ━━━  SCENARIO 2 — Fine-Tuning Strategies  |  Model: densenet121  |  Device: cuda
+2026-03-16 21:01:58 | scenario2.densenet121 | INFO |   ── Strategy: linear_probe ──
+2026-03-16 21:01:59 | scenario2.densenet121 | INFO |     Trainable: 0.4%
+2026-03-16 21:03:36 | scenario2.densenet121 | INFO |   ── Strategy: last_block ──
+2026-03-16 21:03:36 | scenario2.densenet121 | INFO |     Trainable: 31.3%
+2026-03-16 21:05:14 | scenario2.densenet121 | INFO |   ── Strategy: full_finetune ──
+2026-03-16 21:05:15 | scenario2.densenet121 | INFO |     Trainable: 100.0%
+2026-03-16 21:11:42 | scenario2.densenet121 | INFO |   ── Strategy: selective ──
+2026-03-16 21:11:45 | scenario2.densenet121 | INFO |     Trainable: 20.0%
+2026-03-16 21:18:06 | scenario2.densenet121 | INFO |   ✓ Model densenet121 done
+

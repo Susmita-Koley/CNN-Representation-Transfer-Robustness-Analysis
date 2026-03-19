@@ -1,0 +1,24 @@
+# Scenario 1 — Linear Probe Transfer
+# Inherits base_config.yaml; only overrides listed below.
+
+scenario: 1
+name: "linear_probe_transfer"
+description: "Freeze entire backbone, train only linear classifier head."
+
+training:
+  epochs: 30
+  learning_rate: 1.0e-3
+  batch_size: 64
+  early_stopping_patience: 7
+
+fine_tuning:
+  strategy: "linear_probe"
+  freeze_backbone: true
+
+embeddings:
+  n_pca_components: 50
+  n_tsne_components: 2
+  n_umap_components: 2
+  perplexity: 30
+  n_neighbors: 15       # UMAP
+  min_dist: 0.1         # UMAP

@@ -1,0 +1,11 @@
+2026-03-16 14:04:25 | scenario1.efficientnet_b0 | INFO | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-16 14:04:25 | scenario1.efficientnet_b0 | INFO |   SCENARIO 1 — Linear Probe Transfer
+2026-03-16 14:04:25 | scenario1.efficientnet_b0 | INFO |   Model   : efficientnet_b0
+2026-03-16 14:04:25 | scenario1.efficientnet_b0 | INFO |   Device  : cuda | AMP: True
+2026-03-16 14:04:25 | scenario1.efficientnet_b0 | INFO |   Epochs  : 30 | Batch: 64
+2026-03-16 14:04:25 | scenario1.efficientnet_b0 | INFO | ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-03-16 14:04:25 | scenario1.efficientnet_b0 | INFO |   Dataset: 5583 train | 1410 val | 30 classes
+2026-03-16 14:04:28 | scenario1.efficientnet_b0 | INFO |   Params: total=4.05M | trainable=0.04M (0.9%)
+2026-03-16 14:10:18 | scenario1.efficientnet_b0 | INFO |   Extracting features for embeddings …
+2026-03-16 14:10:23 | scenario1.efficientnet_b0 | INFO |   ✓ Model efficientnet_b0 done — Best Val Acc: 82.20%
+

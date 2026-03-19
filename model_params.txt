@@ -1,0 +1,37 @@
+
+=== densenet121 backbone.named_children() ===
+  features             params= 6,953,856
+  global_pool          params=         0
+  head_drop            params=         0
+  classifier           params= 1,025,000
+
+=== densenet121 feature blocks ===
+  conv0                params=     9,408
+  norm0                params=       128
+  pool0                params=         0
+  denseblock1          params=   335,040
+  transition1          params=    33,280
+  denseblock2          params=   919,680
+  transition2          params=   132,096
+  denseblock3          params= 2,837,760
+  transition3          params=   526,336
+  denseblock4          params= 2,158,080
+  norm5                params=     2,048
+
+=== efficientnet_b0 backbone.named_children() ===
+  conv_stem            params=       864
+  bn1                  params=        64
+  blocks               params= 3,594,460
+  conv_head            params=   409,600
+  bn2                  params=     2,560
+  global_pool          params=         0
+  classifier           params= 1,281,000
+
+=== efficientnet_b0 feature blocks ===
+  0                    params=     1,448
+  1                    params=    16,714
+  2                    params=    46,640
+  3                    params=   242,930
+  4                    params=   543,148
+  5                    params= 2,026,348
+  6                    params=   717,232

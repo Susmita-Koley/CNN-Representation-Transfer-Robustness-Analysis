@@ -1,0 +1,4 @@
+Model,Params (M),MACs (G),FLOPs (G)
+resnet50,23.57,4.11,8.22
+densenet121,6.98,2.86,5.73
+efficientnet_b0,4.05,0.4,0.8

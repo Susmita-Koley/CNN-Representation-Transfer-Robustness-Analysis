@@ -1,0 +1,47 @@
+dataset:
+  root: AID
+  num_classes: 30
+  train_split: 0.8
+  seed: 42
+  num_workers: 4
+  pin_memory: true
+  image_size: 224
+models:
+- resnet50
+- densenet121
+- efficientnet_b0
+training:
+  batch_size: 128
+  epochs: 30
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  optimizer: adam
+  scheduler: cosine
+  early_stopping_patience: 5
+  device: cuda
+  mixed_precision: true
+  full_shot:
+    fraction: 1.0
+    epochs: 30
+  twenty_shot:
+    fraction: 0.2
+    epochs: 20
+  five_shot:
+    fraction: 0.05
+    epochs: 20
+checkpointing:
+  save_best: true
+logging:
+  use_tensorboard: true
+  log_gradient_norms: true
+  log_level: INFO
+output:
+  results_root: results
+  plots_root: results
+  report_root: results
+scenario: 3
+name: few_shot_learning
+description: Train with 100%, 20%, 5% of training data.
+fine_tuning:
+  strategy: linear_probe
+seed: 42

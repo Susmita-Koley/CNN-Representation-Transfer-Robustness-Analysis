@@ -1,0 +1,31 @@
+# Scenario 2 — Fine-Tuning Strategies
+# Compares: linear_probe, last_block, full_finetune, selective
+
+scenario: 2
+name: "finetuning_strategies"
+description: "Compare four fine-tuning strategies with identical hyperparameters."
+
+training:
+  epochs: 30
+  learning_rate: 1.0e-3
+  batch_size: 64
+  early_stopping_patience: 7
+
+strategies:
+  - name: "linear_probe"
+    freeze_backbone: true
+    unfreeze_percentage: 0.0
+  - name: "last_block"
+    freeze_backbone: false
+    unfreeze_last_block: true
+    unfreeze_percentage: null     # computed at runtime
+  - name: "full_finetune"
+    freeze_backbone: false
+    unfreeze_percentage: 1.0
+  - name: "selective"
+    freeze_backbone: true
+    unfreeze_percentage: 0.2      # max 20% of total params
+    selection_method: "gradient_magnitude"  # bonus
+
+gradient_logging:
+  log_every_n_epochs: 1

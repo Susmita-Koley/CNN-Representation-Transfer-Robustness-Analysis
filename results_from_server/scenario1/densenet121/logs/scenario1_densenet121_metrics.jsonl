@@ -1,0 +1,14 @@
+{"epoch": 1, "train_loss": 1.89108, "train_acc": 53.161, "val_acc": 59.574, "lr": 0.0009972609476841367, "vram_used_mb": 135.6, "epoch_time_s": 12.2}
+{"epoch": 2, "train_loss": 0.94123, "train_acc": 77.002, "val_acc": 66.312, "lr": 0.0009890738003669028, "vram_used_mb": 135.6, "epoch_time_s": 11.5}
+{"epoch": 3, "train_loss": 0.72728, "train_acc": 81.354, "val_acc": 69.362, "lr": 0.0009755282581475768, "vram_used_mb": 135.6, "epoch_time_s": 11.6}
+{"epoch": 4, "train_loss": 0.63681, "train_acc": 83.253, "val_acc": 69.929, "lr": 0.0009567727288213003, "vram_used_mb": 135.6, "epoch_time_s": 11.6}
+{"epoch": 5, "train_loss": 0.56129, "train_acc": 84.829, "val_acc": 69.929, "lr": 0.0009330127018922195, "vram_used_mb": 135.6, "epoch_time_s": 11.5}
+{"epoch": 6, "train_loss": 0.52339, "train_acc": 85.742, "val_acc": 70.638, "lr": 0.0009045084971874739, "vram_used_mb": 135.6, "epoch_time_s": 11.6}
+{"epoch": 7, "train_loss": 0.48446, "train_acc": 87.086, "val_acc": 74.113, "lr": 0.0008715724127386972, "vram_used_mb": 135.6, "epoch_time_s": 11.6}
+{"epoch": 8, "train_loss": 0.45609, "train_acc": 87.39, "val_acc": 69.645, "lr": 0.0008345653031794292, "vram_used_mb": 135.6, "epoch_time_s": 11.7}
+{"epoch": 9, "train_loss": 0.44665, "train_acc": 87.641, "val_acc": 72.34, "lr": 0.0007938926261462366, "vram_used_mb": 135.6, "epoch_time_s": 11.6}
+{"epoch": 10, "train_loss": 0.4246, "train_acc": 88.555, "val_acc": 73.262, "lr": 0.00075, "vram_used_mb": 135.6, "epoch_time_s": 11.6}
+{"epoch": 11, "train_loss": 0.40739, "train_acc": 88.572, "val_acc": 71.277, "lr": 0.0007033683215379003, "vram_used_mb": 135.6, "epoch_time_s": 11.8}
+{"epoch": 12, "train_loss": 0.38088, "train_acc": 89.665, "val_acc": 71.348, "lr": 0.0006545084971874739, "vram_used_mb": 135.6, "epoch_time_s": 11.6}
+{"epoch": 13, "train_loss": 0.37831, "train_acc": 89.432, "val_acc": 72.553, "lr": 0.0006039558454088797, "vram_used_mb": 135.6, "epoch_time_s": 11.6}
+{"epoch": 14, "train_loss": 0.37236, "train_acc": 89.808, "val_acc": 73.404, "lr": 0.0005522642316338269, "vram_used_mb": 135.6, "epoch_time_s": 11.7}

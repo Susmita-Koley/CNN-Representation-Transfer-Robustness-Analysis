@@ -1,0 +1,13 @@
+2026-03-16 16:59:39 | scenario4.resnet50 | INFO | ━━━  SCENARIO 4 — Corruption Robustness  |  Model: resnet50
+2026-03-16 16:59:42 | scenario4.resnet50 | INFO |   Clean Acc: 81.77%
+2026-03-16 16:59:44 | scenario4.resnet50 | INFO |     gaussian_noise       sev=0.05  | Acc=  4.40% | CE=0.9560 | RR=0.0538
+2026-03-16 16:59:47 | scenario4.resnet50 | INFO |     gaussian_noise       sev=0.1   | Acc=  3.69% | CE=0.9631 | RR=0.0451
+2026-03-16 16:59:50 | scenario4.resnet50 | INFO |     gaussian_noise       sev=0.2   | Acc=  3.69% | CE=0.9631 | RR=0.0451
+2026-03-16 16:59:53 | scenario4.resnet50 | INFO |     motion_blur          sev=5     | Acc= 76.38% | CE=0.2362 | RR=0.9341
+2026-03-16 16:59:56 | scenario4.resnet50 | INFO |     motion_blur          sev=11    | Acc= 56.52% | CE=0.4348 | RR=0.6912
+2026-03-16 17:00:00 | scenario4.resnet50 | INFO |     motion_blur          sev=21    | Acc= 32.41% | CE=0.6759 | RR=0.3964
+2026-03-16 17:00:02 | scenario4.resnet50 | INFO |     brightness_shift     sev=0.2   | Acc= 77.73% | CE=0.2227 | RR=0.9506
+2026-03-16 17:00:05 | scenario4.resnet50 | INFO |     brightness_shift     sev=0.4   | Acc= 68.79% | CE=0.3121 | RR=0.8413
+2026-03-16 17:00:07 | scenario4.resnet50 | INFO |     brightness_shift     sev=0.6   | Acc= 40.64% | CE=0.5936 | RR=0.4970
+2026-03-16 17:00:08 | scenario4.resnet50 | INFO |   ✓ Model resnet50 done
+

@@ -1,0 +1,37 @@
+\begin{table}
+\caption{Corruption Robustness — Scenario 4}
+\label{tab:results}
+\begin{tabular}{llrrrrr}
+\toprule
+model & corruption & severity & acc\_clean\_\% & acc\_corrupted\_\% & CE & RR \\
+\midrule
+resnet50 & gaussian\_noise & 0.05 & 81.77 & 4.40 & 0.96 & 0.05 \\
+resnet50 & gaussian\_noise & 0.10 & 81.77 & 3.69 & 0.96 & 0.05 \\
+resnet50 & gaussian\_noise & 0.20 & 81.77 & 3.69 & 0.96 & 0.05 \\
+resnet50 & motion\_blur & 5.00 & 81.77 & 76.38 & 0.24 & 0.93 \\
+resnet50 & motion\_blur & 11.00 & 81.77 & 56.52 & 0.43 & 0.69 \\
+resnet50 & motion\_blur & 21.00 & 81.77 & 32.41 & 0.68 & 0.40 \\
+resnet50 & brightness\_shift & 0.20 & 81.77 & 77.73 & 0.22 & 0.95 \\
+resnet50 & brightness\_shift & 0.40 & 81.77 & 68.79 & 0.31 & 0.84 \\
+resnet50 & brightness\_shift & 0.60 & 81.77 & 40.64 & 0.59 & 0.50 \\
+densenet121 & gaussian\_noise & 0.05 & 74.11 & 2.55 & 0.97 & 0.03 \\
+densenet121 & gaussian\_noise & 0.10 & 74.11 & 4.18 & 0.96 & 0.06 \\
+densenet121 & gaussian\_noise & 0.20 & 74.11 & 4.18 & 0.96 & 0.06 \\
+densenet121 & motion\_blur & 5.00 & 74.11 & 77.94 & 0.22 & 1.05 \\
+densenet121 & motion\_blur & 11.00 & 74.11 & 43.26 & 0.57 & 0.58 \\
+densenet121 & motion\_blur & 21.00 & 74.11 & 23.12 & 0.77 & 0.31 \\
+densenet121 & brightness\_shift & 0.20 & 74.11 & 70.57 & 0.29 & 0.95 \\
+densenet121 & brightness\_shift & 0.40 & 74.11 & 70.50 & 0.29 & 0.95 \\
+densenet121 & brightness\_shift & 0.60 & 74.11 & 55.32 & 0.45 & 0.75 \\
+efficientnet\_b0 & gaussian\_noise & 0.05 & 82.20 & 3.33 & 0.97 & 0.04 \\
+efficientnet\_b0 & gaussian\_noise & 0.10 & 82.20 & 5.32 & 0.95 & 0.06 \\
+efficientnet\_b0 & gaussian\_noise & 0.20 & 82.20 & 1.56 & 0.98 & 0.02 \\
+efficientnet\_b0 & motion\_blur & 5.00 & 82.20 & 77.09 & 0.23 & 0.94 \\
+efficientnet\_b0 & motion\_blur & 11.00 & 82.20 & 45.04 & 0.55 & 0.55 \\
+efficientnet\_b0 & motion\_blur & 21.00 & 82.20 & 20.64 & 0.79 & 0.25 \\
+efficientnet\_b0 & brightness\_shift & 0.20 & 82.20 & 77.59 & 0.22 & 0.94 \\
+efficientnet\_b0 & brightness\_shift & 0.40 & 82.20 & 70.43 & 0.30 & 0.86 \\
+efficientnet\_b0 & brightness\_shift & 0.60 & 82.20 & 46.38 & 0.54 & 0.56 \\
+\bottomrule
+\end{tabular}
+\end{table}

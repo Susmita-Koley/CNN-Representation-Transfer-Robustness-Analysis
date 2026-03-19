@@ -1,0 +1,8 @@
+2026-03-16 17:07:03 | scenario5.resnet50 | INFO | ━━━  SCENARIO 5 — Layer-Wise Probing  |  Model: resnet50  |  Device: cuda
+2026-03-16 17:07:03 | scenario5.resnet50 | INFO |   Layers: {'early': 'backbone.layer1', 'middle': 'backbone.layer3', 'final': 'backbone.layer4'}
+2026-03-16 17:07:04 | scenario5.resnet50 | INFO |   Resolved layers: {'early': 'backbone.layer1', 'middle': 'backbone.layer3', 'final': 'backbone.layer4'}
+2026-03-16 17:07:19 | scenario5.resnet50 | INFO |   early    (backbone.layer1)                             Val:  72.55%  Train:  95.18%
+2026-03-16 17:07:23 | scenario5.resnet50 | INFO |   middle   (backbone.layer3)                             Val:  92.48%  Train: 100.00%
+2026-03-16 17:07:29 | scenario5.resnet50 | INFO |   final    (backbone.layer4)                             Val:  89.01%  Train: 100.00%
+2026-03-16 17:07:30 | scenario5.resnet50 | INFO |   ✓ Model resnet50 done
+

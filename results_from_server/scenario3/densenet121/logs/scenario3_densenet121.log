@@ -1,0 +1,10 @@
+2026-03-16 16:47:15 | scenario3.densenet121 | INFO | ━━━  SCENARIO 3 — Few-Shot  |  Model: densenet121  |  Device: cuda
+2026-03-16 16:47:15 | scenario3.densenet121 | INFO |   ── Data fraction: 100%  |  max_epochs: 30
+2026-03-16 16:47:15 | scenario3.densenet121 | INFO |     Train samples: 5583 | Val: 1410
+2026-03-16 16:48:28 | scenario3.densenet121 | INFO |   ── Data fraction: 20%  |  max_epochs: 20
+2026-03-16 16:48:28 | scenario3.densenet121 | INFO |     Train samples: 1116 | Val: 1410
+2026-03-16 16:49:17 | scenario3.densenet121 | INFO |   ── Data fraction: 5%  |  max_epochs: 20
+2026-03-16 16:49:17 | scenario3.densenet121 | INFO |     Train samples: 279 | Val: 1410
+2026-03-16 16:50:27 | scenario3.densenet121 | INFO |   Δ (Acc100-Acc5)/Acc100 = 0.2219  |  Train-Val gap: 14.96%
+2026-03-16 16:50:27 | scenario3.densenet121 | INFO |   ✓ Model densenet121 done
+

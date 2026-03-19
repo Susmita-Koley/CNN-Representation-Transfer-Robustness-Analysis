@@ -1,0 +1,25 @@
+2026-03-16 17:07:03 | scenario5.resnet50 | INFO | ━━━  SCENARIO 5 — Layer-Wise Probing  |  Model: resnet50  |  Device: cuda
+2026-03-16 17:07:03 | scenario5.resnet50 | INFO |   Layers: {'early': 'backbone.layer1', 'middle': 'backbone.layer3', 'final': 'backbone.layer4'}
+2026-03-16 17:07:04 | scenario5.resnet50 | INFO |   Resolved layers: {'early': 'backbone.layer1', 'middle': 'backbone.layer3', 'final': 'backbone.layer4'}
+2026-03-16 17:07:19 | scenario5.resnet50 | INFO |   early    (backbone.layer1)                             Val:  72.55%  Train:  95.18%
+2026-03-16 17:07:23 | scenario5.resnet50 | INFO |   middle   (backbone.layer3)                             Val:  92.48%  Train: 100.00%
+2026-03-16 17:07:29 | scenario5.resnet50 | INFO |   final    (backbone.layer4)                             Val:  89.01%  Train: 100.00%
+2026-03-16 17:07:30 | scenario5.resnet50 | INFO |   ✓ Model resnet50 done
+
+2026-03-16 17:07:30 | scenario5.densenet121 | INFO | ━━━  SCENARIO 5 — Layer-Wise Probing  |  Model: densenet121  |  Device: cuda
+2026-03-16 17:07:30 | scenario5.densenet121 | INFO |   Layers: {'early': 'backbone.features.denseblock1', 'middle': 'backbone.features.denseblock3', 'final': 'backbone.features.denseblock4'}
+2026-03-16 17:07:30 | scenario5.densenet121 | INFO |   Resolved layers: {'early': 'backbone.features.denseblock1', 'middle': 'backbone.features.denseblock3', 'final': 'backbone.features.denseblock4'}
+2026-03-16 17:07:46 | scenario5.densenet121 | INFO |   early    (backbone.features.denseblock1)               Val:  74.61%  Train:  86.41%
+2026-03-16 17:07:50 | scenario5.densenet121 | INFO |   middle   (backbone.features.denseblock3)               Val:  90.85%  Train: 100.00%
+2026-03-16 17:07:54 | scenario5.densenet121 | INFO |   final    (backbone.features.denseblock4)               Val:  91.21%  Train: 100.00%
+2026-03-16 17:07:54 | scenario5.densenet121 | INFO |   ✓ Model densenet121 done
+
+2026-03-16 17:07:54 | scenario5.efficientnet_b0 | INFO | ━━━  SCENARIO 5 — Layer-Wise Probing  |  Model: efficientnet_b0  |  Device: cuda
+2026-03-16 17:07:54 | scenario5.efficientnet_b0 | INFO |   Layers: {'early': 'backbone.blocks.1', 'middle': 'backbone.blocks.4', 'final': 'backbone.blocks.6'}
+2026-03-16 17:07:55 | scenario5.efficientnet_b0 | INFO |   Resolved layers: {'early': 'backbone.blocks.1', 'middle': 'backbone.blocks.4', 'final': 'backbone.blocks.6'}
+2026-03-16 17:08:08 | scenario5.efficientnet_b0 | INFO |   early    (backbone.blocks.1)                           Val:  56.60%  Train:  58.39%
+2026-03-16 17:08:10 | scenario5.efficientnet_b0 | INFO |   middle   (backbone.blocks.4)                           Val:  84.96%  Train:  96.65%
+2026-03-16 17:08:13 | scenario5.efficientnet_b0 | INFO |   final    (backbone.blocks.6)                           Val:  89.36%  Train: 100.00%
+2026-03-16 17:08:13 | scenario5.efficientnet_b0 | INFO |   ✓ Model efficientnet_b0 done
+
+2026-03-16 17:08:13 | scenario5 | INFO | Scenario 5 complete.

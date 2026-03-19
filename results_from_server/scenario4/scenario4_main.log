@@ -1,0 +1,40 @@
+2026-03-16 16:59:39 | scenario4.resnet50 | INFO | ━━━  SCENARIO 4 — Corruption Robustness  |  Model: resnet50
+2026-03-16 16:59:42 | scenario4.resnet50 | INFO |   Clean Acc: 81.77%
+2026-03-16 16:59:44 | scenario4.resnet50 | INFO |     gaussian_noise       sev=0.05  | Acc=  4.40% | CE=0.9560 | RR=0.0538
+2026-03-16 16:59:47 | scenario4.resnet50 | INFO |     gaussian_noise       sev=0.1   | Acc=  3.69% | CE=0.9631 | RR=0.0451
+2026-03-16 16:59:50 | scenario4.resnet50 | INFO |     gaussian_noise       sev=0.2   | Acc=  3.69% | CE=0.9631 | RR=0.0451
+2026-03-16 16:59:53 | scenario4.resnet50 | INFO |     motion_blur          sev=5     | Acc= 76.38% | CE=0.2362 | RR=0.9341
+2026-03-16 16:59:56 | scenario4.resnet50 | INFO |     motion_blur          sev=11    | Acc= 56.52% | CE=0.4348 | RR=0.6912
+2026-03-16 17:00:00 | scenario4.resnet50 | INFO |     motion_blur          sev=21    | Acc= 32.41% | CE=0.6759 | RR=0.3964
+2026-03-16 17:00:02 | scenario4.resnet50 | INFO |     brightness_shift     sev=0.2   | Acc= 77.73% | CE=0.2227 | RR=0.9506
+2026-03-16 17:00:05 | scenario4.resnet50 | INFO |     brightness_shift     sev=0.4   | Acc= 68.79% | CE=0.3121 | RR=0.8413
+2026-03-16 17:00:07 | scenario4.resnet50 | INFO |     brightness_shift     sev=0.6   | Acc= 40.64% | CE=0.5936 | RR=0.4970
+2026-03-16 17:00:08 | scenario4.resnet50 | INFO |   ✓ Model resnet50 done
+
+2026-03-16 17:00:08 | scenario4.densenet121 | INFO | ━━━  SCENARIO 4 — Corruption Robustness  |  Model: densenet121
+2026-03-16 17:00:10 | scenario4.densenet121 | INFO |   Clean Acc: 74.11%
+2026-03-16 17:00:13 | scenario4.densenet121 | INFO |     gaussian_noise       sev=0.05  | Acc=  2.55% | CE=0.9745 | RR=0.0344
+2026-03-16 17:00:16 | scenario4.densenet121 | INFO |     gaussian_noise       sev=0.1   | Acc=  4.18% | CE=0.9582 | RR=0.0565
+2026-03-16 17:00:19 | scenario4.densenet121 | INFO |     gaussian_noise       sev=0.2   | Acc=  4.18% | CE=0.9582 | RR=0.0565
+2026-03-16 17:00:22 | scenario4.densenet121 | INFO |     motion_blur          sev=5     | Acc= 77.94% | CE=0.2206 | RR=1.0517
+2026-03-16 17:00:25 | scenario4.densenet121 | INFO |     motion_blur          sev=11    | Acc= 43.26% | CE=0.5674 | RR=0.5837
+2026-03-16 17:00:29 | scenario4.densenet121 | INFO |     motion_blur          sev=21    | Acc= 23.12% | CE=0.7688 | RR=0.3120
+2026-03-16 17:00:32 | scenario4.densenet121 | INFO |     brightness_shift     sev=0.2   | Acc= 70.57% | CE=0.2943 | RR=0.9522
+2026-03-16 17:00:34 | scenario4.densenet121 | INFO |     brightness_shift     sev=0.4   | Acc= 70.50% | CE=0.2950 | RR=0.9512
+2026-03-16 17:00:37 | scenario4.densenet121 | INFO |     brightness_shift     sev=0.6   | Acc= 55.32% | CE=0.4468 | RR=0.7464
+2026-03-16 17:00:37 | scenario4.densenet121 | INFO |   ✓ Model densenet121 done
+
+2026-03-16 17:00:37 | scenario4.efficientnet_b0 | INFO | ━━━  SCENARIO 4 — Corruption Robustness  |  Model: efficientnet_b0
+2026-03-16 17:00:40 | scenario4.efficientnet_b0 | INFO |   Clean Acc: 82.20%
+2026-03-16 17:00:42 | scenario4.efficientnet_b0 | INFO |     gaussian_noise       sev=0.05  | Acc=  3.33% | CE=0.9667 | RR=0.0406
+2026-03-16 17:00:45 | scenario4.efficientnet_b0 | INFO |     gaussian_noise       sev=0.1   | Acc=  5.32% | CE=0.9468 | RR=0.0647
+2026-03-16 17:00:47 | scenario4.efficientnet_b0 | INFO |     gaussian_noise       sev=0.2   | Acc=  1.56% | CE=0.9844 | RR=0.0190
+2026-03-16 17:00:50 | scenario4.efficientnet_b0 | INFO |     motion_blur          sev=5     | Acc= 77.09% | CE=0.2291 | RR=0.9379
+2026-03-16 17:00:54 | scenario4.efficientnet_b0 | INFO |     motion_blur          sev=11    | Acc= 45.04% | CE=0.5496 | RR=0.5479
+2026-03-16 17:00:57 | scenario4.efficientnet_b0 | INFO |     motion_blur          sev=21    | Acc= 20.64% | CE=0.7936 | RR=0.2511
+2026-03-16 17:01:00 | scenario4.efficientnet_b0 | INFO |     brightness_shift     sev=0.2   | Acc= 77.59% | CE=0.2241 | RR=0.9439
+2026-03-16 17:01:02 | scenario4.efficientnet_b0 | INFO |     brightness_shift     sev=0.4   | Acc= 70.43% | CE=0.2957 | RR=0.8568
+2026-03-16 17:01:05 | scenario4.efficientnet_b0 | INFO |     brightness_shift     sev=0.6   | Acc= 46.38% | CE=0.5362 | RR=0.5643
+2026-03-16 17:01:05 | scenario4.efficientnet_b0 | INFO |   ✓ Model efficientnet_b0 done
+
+2026-03-16 17:01:05 | scenario4 | INFO | Scenario 4 complete.

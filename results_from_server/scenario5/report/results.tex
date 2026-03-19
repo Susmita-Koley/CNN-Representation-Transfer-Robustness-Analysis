@@ -1,0 +1,19 @@
+\begin{table}
+\caption{Layer-Wise Probing — Scenario 5}
+\label{tab:results}
+\begin{tabular}{lllr}
+\toprule
+model & layer\_key & layer\_path & probe\_val\_acc\_\% \\
+\midrule
+resnet50 & early & backbone.layer1 & 72.55 \\
+resnet50 & middle & backbone.layer3 & 92.48 \\
+resnet50 & final & backbone.layer4 & 89.01 \\
+densenet121 & early & backbone.features.denseblock1 & 74.61 \\
+densenet121 & middle & backbone.features.denseblock3 & 90.85 \\
+densenet121 & final & backbone.features.denseblock4 & 91.21 \\
+efficientnet\_b0 & early & backbone.blocks.1 & 56.60 \\
+efficientnet\_b0 & middle & backbone.blocks.4 & 84.96 \\
+efficientnet\_b0 & final & backbone.blocks.6 & 89.36 \\
+\bottomrule
+\end{tabular}
+\end{table}

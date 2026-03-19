@@ -1,0 +1,22 @@
+\begin{table}
+\caption{Fine-Tuning Strategies — Scenario 2}
+\label{tab:results}
+\begin{tabular}{llrrr}
+\toprule
+Model & Scenario & Val Acc (\%) & Params (M) & Train Time (s) \\
+\midrule
+resnet50 & 2\_linear\_probe & 80.78 & 23.57 & 369.40 \\
+resnet50 & 2\_last\_block & 95.25 & 23.57 & 386.60 \\
+resnet50 & 2\_full\_finetune & 97.23 & 23.57 & 408.20 \\
+resnet50 & 2\_selective & 95.96 & 23.57 & 443.70 \\
+densenet121 & 2\_linear\_probe & 73.19 & 6.98 & 97.10 \\
+densenet121 & 2\_last\_block & 87.30 & 6.98 & 97.30 \\
+densenet121 & 2\_full\_finetune & 96.88 & 6.98 & 386.50 \\
+densenet121 & 2\_selective & 95.32 & 6.98 & 380.50 \\
+efficientnet\_b0 & 2\_linear\_probe & 82.06 & 4.05 & 366.60 \\
+efficientnet\_b0 & 2\_last\_block & 89.93 & 4.05 & 359.20 \\
+efficientnet\_b0 & 2\_full\_finetune & 97.16 & 4.05 & 376.20 \\
+efficientnet\_b0 & 2\_selective & 96.67 & 4.05 & 319.40 \\
+\bottomrule
+\end{tabular}
+\end{table}

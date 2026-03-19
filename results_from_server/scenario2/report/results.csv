@@ -1,0 +1,13 @@
+Model,Scenario,Val Acc (%),Params (M),Train Time (s)
+resnet50,2_linear_probe,80.78,23.57,369.4
+resnet50,2_last_block,95.25,23.57,386.6
+resnet50,2_full_finetune,97.23,23.57,408.2
+resnet50,2_selective,95.96,23.57,443.7
+densenet121,2_linear_probe,73.19,6.98,97.1
+densenet121,2_last_block,87.3,6.98,97.3
+densenet121,2_full_finetune,96.88,6.98,386.5
+densenet121,2_selective,95.32,6.98,380.5
+efficientnet_b0,2_linear_probe,82.06,4.05,366.6
+efficientnet_b0,2_last_block,89.93,4.05,359.2
+efficientnet_b0,2_full_finetune,97.16,4.05,376.2
+efficientnet_b0,2_selective,96.67,4.05,319.4

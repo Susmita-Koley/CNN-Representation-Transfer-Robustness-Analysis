@@ -1,0 +1,26 @@
+# Scenario 3 — Few-Shot Learning
+
+scenario: 3
+name: "few_shot_learning"
+description: "Train with 100%, 20%, 5% of training data."
+
+training:
+  batch_size: 64
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-4
+  early_stopping_patience: 5
+
+  full_shot:
+    fraction: 1.0
+    epochs: 30
+  twenty_shot:
+    fraction: 0.20
+    epochs: 20
+  five_shot:
+    fraction: 0.05
+    epochs: 20
+
+fine_tuning:
+  strategy: "linear_probe"   # freeze backbone, only train head (fair comparison)
+
+seed: 42

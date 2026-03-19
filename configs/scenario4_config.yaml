@@ -1,0 +1,21 @@
+# Scenario 4 — Corruption Robustness
+
+scenario: 4
+name: "corruption_robustness"
+description: "Evaluate models on corrupted validation images."
+
+# Models should be loaded from Scenario 1 best checkpoints (linear probe, frozen backbone)
+load_from_scenario: 1
+
+corruptions:
+  gaussian_noise:
+    sigmas: [0.05, 0.1, 0.2]
+  motion_blur:
+    kernel_sizes: [5, 11, 21]      # maps to low/medium/high severity
+  brightness_shift:
+    deltas: [0.2, 0.4, 0.6]        # additive shift on [0,1] scale
+
+metrics:
+  - corruption_error       # CE = 1 - Acc_corrupted
+  - relative_robustness    # RR = Acc_corrupted / Acc_clean
+  - accuracy

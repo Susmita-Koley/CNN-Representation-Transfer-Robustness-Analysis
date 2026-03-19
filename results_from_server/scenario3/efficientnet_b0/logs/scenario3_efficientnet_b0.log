@@ -1,0 +1,10 @@
+2026-03-16 16:50:27 | scenario3.efficientnet_b0 | INFO | ━━━  SCENARIO 3 — Few-Shot  |  Model: efficientnet_b0  |  Device: cuda
+2026-03-16 16:50:27 | scenario3.efficientnet_b0 | INFO |   ── Data fraction: 100%  |  max_epochs: 30
+2026-03-16 16:50:27 | scenario3.efficientnet_b0 | INFO |     Train samples: 5583 | Val: 1410
+2026-03-16 16:56:29 | scenario3.efficientnet_b0 | INFO |   ── Data fraction: 20%  |  max_epochs: 20
+2026-03-16 16:56:29 | scenario3.efficientnet_b0 | INFO |     Train samples: 1116 | Val: 1410
+2026-03-16 16:58:05 | scenario3.efficientnet_b0 | INFO |   ── Data fraction: 5%  |  max_epochs: 20
+2026-03-16 16:58:05 | scenario3.efficientnet_b0 | INFO |     Train samples: 279 | Val: 1410
+2026-03-16 16:59:13 | scenario3.efficientnet_b0 | INFO |   Δ (Acc100-Acc5)/Acc100 = 0.3708  |  Train-Val gap: 5.06%
+2026-03-16 16:59:13 | scenario3.efficientnet_b0 | INFO |   ✓ Model efficientnet_b0 done
+

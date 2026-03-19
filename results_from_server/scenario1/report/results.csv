@@ -1,0 +1,4 @@
+Model,Scenario,Val Acc (%),Params (M),Train Time (s)
+resnet50,1_linear_probe,81.99,23.57,354.2
+densenet121,1_linear_probe,74.11,6.98,165.1
+efficientnet_b0,1_linear_probe,82.2,4.05,346.7

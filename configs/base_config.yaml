@@ -1,0 +1,50 @@
+# ============================================================
+# GNR638 Assignment 2 — Base Configuration
+# All scenario configs inherit from this.
+# ============================================================
+
+# ── Dataset ──────────────────────────────────────────────────
+dataset:
+  root: "AID"                    # Path to AID folder (relative to project root)
+  num_classes: 30
+  train_split: 0.8               # 80% train, 20% validation
+  seed: 42
+  num_workers: 4
+  pin_memory: true
+  image_size: 224
+
+# ── Models ───────────────────────────────────────────────────
+models:
+  - resnet50
+  - densenet121
+  - efficientnet_b0
+
+# ── Training ─────────────────────────────────────────────────
+training:
+  batch_size: 32                 # Safe for 6GB VRAM (use 64 if ≥16GB)
+  epochs: 30
+  learning_rate: 1.0e-3
+  weight_decay: 1.0e-4
+  optimizer: "adam"              # adam | sgd
+  scheduler: "cosine"           # cosine | step | none
+  early_stopping_patience: 7
+  device: "cuda"                 # cuda | cpu | mps | auto
+  mixed_precision: true          # AMP: halves VRAM usage, 2× faster on RTX cards
+
+# ── Checkpointing ────────────────────────────────────────────
+checkpointing:
+  save_best: true
+  # Paths are set per-scenario at runtime (results/scenarioN/<model>/)
+
+# ── Logging ──────────────────────────────────────────────────
+logging:
+  use_tensorboard: true
+  log_gradient_norms: true
+  log_level: "INFO"
+  # All log dirs set per-scenario at runtime
+
+# ── Output roots (scenario scripts append scenarioN/<model>/) ──
+output:
+  results_root: "results"        # All output goes under results/scenarioN/<model>/
+  plots_root:   "results"        # plots saved inside results/scenarioN/<model>/plots/
+  report_root:  "results"        # tables saved in results/scenarioN/report/

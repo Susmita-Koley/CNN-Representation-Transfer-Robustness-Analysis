@@ -1,0 +1,52 @@
+dataset:
+  root: AID
+  num_classes: 30
+  train_split: 0.8
+  seed: 42
+  num_workers: 4
+  pin_memory: true
+  image_size: 224
+models:
+- resnet50
+- densenet121
+- efficientnet_b0
+training:
+  batch_size: 128
+  epochs: 30
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  optimizer: adam
+  scheduler: cosine
+  early_stopping_patience: 7
+  device: cuda
+  mixed_precision: true
+checkpointing:
+  save_best: true
+logging:
+  use_tensorboard: true
+  log_gradient_norms: true
+  log_level: INFO
+output:
+  results_root: results
+  plots_root: results
+  report_root: results
+scenario: 2
+name: finetuning_strategies
+description: Compare four fine-tuning strategies with identical hyperparameters.
+strategies:
+- name: linear_probe
+  freeze_backbone: true
+  unfreeze_percentage: 0.0
+- name: last_block
+  freeze_backbone: false
+  unfreeze_last_block: true
+  unfreeze_percentage: null
+- name: full_finetune
+  freeze_backbone: false
+  unfreeze_percentage: 1.0
+- name: selective
+  freeze_backbone: true
+  unfreeze_percentage: 0.2
+  selection_method: gradient_magnitude
+gradient_logging:
+  log_every_n_epochs: 1

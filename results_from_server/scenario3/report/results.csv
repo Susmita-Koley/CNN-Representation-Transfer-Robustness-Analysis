@@ -1,0 +1,10 @@
+Model,Scenario,Val Acc (%),Params (M),Train Time (s)
+resnet50,3_fewshot_100pct,80.78,23.57,367.4
+resnet50,3_fewshot_20pct,63.83,23.57,101.3
+resnet50,3_fewshot_5pct,29.72,23.57,73.5
+densenet121,3_fewshot_100pct,73.19,6.98,71.9
+densenet121,3_fewshot_20pct,71.99,6.98,48.4
+densenet121,3_fewshot_5pct,56.95,6.98,70.0
+efficientnet_b0,3_fewshot_100pct,82.06,4.05,360.8
+efficientnet_b0,3_fewshot_20pct,72.2,4.05,96.1
+efficientnet_b0,3_fewshot_5pct,51.63,4.05,67.2
